@@ -1,0 +1,9 @@
+{
+  "name": "owner-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Qafila owner-web (static site, deploy anywhere)",
+  "scripts": {
+    "dev": "node dev-server.js 3001"
+  }
+}
